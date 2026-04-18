@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div id="calculator">
+        <input id="text" readonly>
+        <div id="buttons">
+            <button onclick="clearDisplay()" id="sigma">C</button>
+            <button onclick="addText('/')" id="sigma">/</button>
+            <button onclick="addText('*')" id="sigma">×</button>
+            <button onclick="deleteLast()">DEL</button>
+            
+            <button onclick="addText('7')">7</button>
+            <button onclick="addText('8')">8</button>
+            <button onclick="addText('9')">9</button>
+            <button onclick="addText('-')" id="sigma">-</button>
+            
+            <button onclick="addText('4')">4</button>
+            <button onclick="addText('5')">5</button>
+            <button onclick="addText('6')">6</button>
+            <button onclick="addText('+')" id="sigma">+</button>
+            
+            <button onclick="calculate()">=</button>
+            <button onclick="addText('0')">0</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

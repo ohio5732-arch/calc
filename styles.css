@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f3; /* Soft light background to make the dark calc pop */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+#calculator {
+    background-color: hsl(0, 0%, 10%); /* Deep charcoal */
+    border-radius: 30px;
+    padding: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px; /* Standard calculator width */
+}
+
+#text {
+    width: 100%;
+    height: 120px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 4rem;
+    text-align: right; /* Standard calculator alignment */
+    padding: 20px;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px; /* More space between buttons looks cleaner */
+}
+
+button {
+    aspect-ratio: 1 / 1; /* Keeps buttons perfectly circular */
+    border-radius: 50%;
+    border: none;
+    background-color: hsl(0, 0%, 25%);
+    color: white;
+    font-size: 1.8rem; /* Slightly smaller for better balance */
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hover effect to make it feel interactive */
+button:hover {
+    background-color: hsl(0, 0%, 35%);
+    transform: translateY(-2px);
+}
+
+/* Active effect when clicked */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Your special Sigma/Orange color */
+#sigma {
+    background-color: #ff9500; /* Classic calculator orange */
+    color: white;
+}
+
+#sigma:hover {
+    background-color: #ffb03b;
+}
+
+/* Style for the top row (C, DEL, etc) to look different */
+button:nth-child(-n+3) {
+    background-color: hsl(0, 0%, 60%);
+    color: black;
+}
+
+button:nth-child(-n+3):hover {
+    background-color: hsl(0, 0%, 75%);
+}
